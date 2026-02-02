@@ -26,8 +26,8 @@ if (AI_PROVIDER === "chatgpt" && !OPENAI_API_KEY) {
 // CHEFKOCH API KONFIGURATION
 // ============================================================================
 const CHEFKOCH_API_URL = "https://chefkochapi.tausz.tech/recipe?url=";
-const CHEFKOCH_USERNAME = process.env.CHEFKOCH_USERNAME
-const CHEFKOCH_PASSWORD = process.env.CHEFKOCH_PASSWORD
+const CHEFKOCH_USERNAME = process.env.CHEFKOCH_USERNAME;
+const CHEFKOCH_PASSWORD = process.env.CHEFKOCH_PASSWORD;
 const CHEFKOCH_AUTH_HEADER = "Basic " + Buffer.from(`${CHEFKOCH_USERNAME}:${CHEFKOCH_PASSWORD}`).toString("base64");
 
 // ============================================================================
